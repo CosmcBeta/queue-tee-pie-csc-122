@@ -6,9 +6,10 @@ class Cutie
 {
 public:
 	Cutie(std::string description, int cutenessRating);
+	virtual ~Cutie() = 0;
 
-	virtual std::string getDescription() const = 0;
-	virtual int getCutenessRating() const = 0;
+	std::string getDescription() const;
+	int getCutenessRating() const;
 
 private:
 	std::string description_;

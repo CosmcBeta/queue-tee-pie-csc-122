@@ -16,7 +16,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(queue_test tests/queue_test.cpp src/queue.cpp src/cutie.cpp)
-add_executable(main main.cpp src/queue.cpp src/cutie.cpp)
+add_executable(queue_test tests/queue_test.cpp src/queue.cpp src/cutie.cpp src/bunny.cpp src/kitty.cpp src/puppy.cpp)
+add_executable(main main.cpp src/queue.cpp src/cutie.cpp src/bunny.cpp src/kitty.cpp src/puppy.cpp)
 
 target_link_libraries(queue_test PRIVATE Catch2::Catch2WithMain)
