@@ -1,16 +1,16 @@
+#pragma once
+
 #include <string>
 
-class Cutie {
-  private:
-    std::string description;
-    int cuteness_rating;
+class Cutie
+{
+public:
+	Cutie(std::string description, int cutenessRating);
 
-  public:
-    Cutie(std::string description, int cuteness_rating) {
-      this->description = description;
-      this->cuteness_rating = cuteness_rating;
-    }
+	virtual std::string getDescription() const = 0;
+	virtual int getCutenessRating() const = 0;
 
-    virtual std::string get_description() = 0;
-    virtual int get_cuteness_rating() = 0;
-}
+private:
+	std::string description_;
+	int cutenessRating_;
+};
